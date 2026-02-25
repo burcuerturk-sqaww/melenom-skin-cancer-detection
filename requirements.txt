@@ -1,0 +1,14 @@
+# Phase 1 - Model Eğitimi + Veri Seti İndirme
+torch>=2.1.0
+torchvision>=0.16.0
+tqdm>=4.66.0
+numpy>=1.24.0
+onnx>=1.15.0
+Pillow>=10.0.0
+scikit-learn>=1.3.0   # Metrikler için (opsiyonel)
+matplotlib>=3.7.0     # Görselleştirme için (opsiyonel)
+
+# Veri seti indirme için (download_dataset.py)
+requests>=2.31.0
+isic-cli>=12.0.0      # Yöntem 1: Resmi ISIC CLI (önerilen)
+kaggle>=1.6.0         # Yöntem 3: Kaggle API (opsiyonel)
